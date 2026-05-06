@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:padding="16dp">
+
+    <TextView android:id="@+id/tv_type" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="支出" android:textSize="16sp" android:textColor="#E53935"
+        android:padding="8dp" android:background="@drawable/bg_input_rounded"
+        android:layout_marginBottom="12dp" android:clickable="true" android:focusable="true" />
+
+    <EditText android:id="@+id/et_amount" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="金额" android:inputType="numberDecimal" android:background="@drawable/bg_input_rounded"
+        android:padding="14dp" android:textColor="@color/text_primary" android:textColorHint="@color/text_hint"
+        android:layout_marginBottom="12dp" />
+
+    <EditText android:id="@+id/et_note" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="备注（可选）" android:inputType="text" android:background="@drawable/bg_input_rounded"
+        android:padding="14dp" android:textColor="@color/text_primary" android:textColorHint="@color/text_hint" />
+</LinearLayout>

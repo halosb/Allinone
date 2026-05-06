@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/bg_primary"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="56dp"
+        android:orientation="horizontal" android:gravity="center_vertical" android:paddingHorizontal="16dp">
+        <ImageView android:id="@+id/iv_back" android:layout_width="32dp" android:layout_height="32dp"
+            android:src="@android:drawable/ic_menu_revert" android:padding="4dp" app:tint="@color/icon_primary" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="BMI计算器" android:textColor="@color/text_primary" android:textSize="20sp"
+            android:textStyle="bold" android:layout_marginStart="12dp" />
+    </LinearLayout>
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider" />
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical" android:gravity="center_horizontal" android:padding="24dp">
+
+        <TextView android:id="@+id/tv_result" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="--" android:textSize="64sp" android:textStyle="bold" android:textColor="@color/text_primary"
+            android:layout_marginTop="40dp" />
+
+        <TextView android:id="@+id/tv_category" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="请输入数据" android:textSize="20sp" android:textColor="@color/text_secondary"
+            android:layout_marginTop="8dp" />
+
+        <EditText android:id="@+id/et_height" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:background="@drawable/bg_input_rounded" android:hint="身高 (cm)" android:inputType="numberDecimal"
+            android:padding="16dp" android:textColor="@color/text_primary" android:textColorHint="@color/text_hint"
+            android:textSize="16sp" android:layout_marginTop="40dp" />
+
+        <EditText android:id="@+id/et_weight" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:background="@drawable/bg_input_rounded" android:hint="体重 (kg)" android:inputType="numberDecimal"
+            android:padding="16dp" android:textColor="@color/text_primary" android:textColorHint="@color/text_hint"
+            android:textSize="16sp" android:layout_marginTop="16dp" />
+
+        <com.google.android.material.button.MaterialButton android:id="@+id/btn_calculate"
+            android:layout_width="match_parent" android:layout_height="48dp"
+            android:text="计算BMI" app:cornerRadius="12dp" app:backgroundTint="@color/primary"
+            android:layout_marginTop="24dp" />
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="偏瘦: ＜18.5 | 正常: 18.5~24 | 偏胖: 24~28 | 肥胖: ＞28"
+            android:textColor="@color/text_hint" android:textSize="13sp" android:gravity="center"
+            android:layout_marginTop="24dp" />
+    </LinearLayout>
+</LinearLayout>

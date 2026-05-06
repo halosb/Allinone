@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/bg_primary"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="56dp"
+        android:orientation="horizontal" android:gravity="center_vertical" android:paddingHorizontal="16dp">
+        <ImageView android:id="@+id/iv_back" android:layout_width="32dp" android:layout_height="32dp"
+            android:src="@android:drawable/ic_menu_revert" android:padding="4dp" app:tint="@color/icon_primary" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="进制转换" android:textColor="@color/text_primary" android:textSize="20sp"
+            android:textStyle="bold" android:layout_marginStart="12dp" />
+    </LinearLayout>
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider" />
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical" android:padding="24dp">
+
+        <EditText android:id="@+id/et_input" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:background="@drawable/bg_input_rounded" android:hint="输入数字 (支持0x/0b/0o前缀)"
+            android:inputType="text" android:padding="16dp" android:textColor="@color/text_primary"
+            android:textColorHint="@color/text_hint" android:textSize="18sp" android:fontFamily="monospace" />
+
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="24dp"
+            app:cardCornerRadius="12dp" app:cardElevation="1dp" app:cardBackgroundColor="@color/bg_card" app:strokeWidth="0dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="20dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="16dp">
+                    <TextView android:layout_width="60dp" android:layout_height="wrap_content"
+                        android:text="二进制" android:textColor="@color/text_secondary" android:textSize="14sp" />
+                    <TextView android:id="@+id/tv_bin" android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:text="--" android:textColor="@color/text_primary"
+                        android:textSize="16sp" android:fontFamily="monospace" android:textIsSelectable="true" />
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginVertical="16dp">
+                    <TextView android:layout_width="60dp" android:layout_height="wrap_content"
+                        android:text="八进制" android:textColor="@color/text_secondary" android:textSize="14sp" />
+                    <TextView android:id="@+id/tv_oct" android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:text="--" android:textColor="@color/text_primary"
+                        android:textSize="16sp" android:fontFamily="monospace" android:textIsSelectable="true" />
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginVertical="16dp">
+                    <TextView android:layout_width="60dp" android:layout_height="wrap_content"
+                        android:text="十进制" android:textColor="@color/text_secondary" android:textSize="14sp" />
+                    <TextView android:id="@+id/tv_dec" android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:text="--" android:textColor="@color/text_primary"
+                        android:textSize="16sp" android:fontFamily="monospace" android:textIsSelectable="true" />
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginTop="16dp">
+                    <TextView android:layout_width="60dp" android:layout_height="wrap_content"
+                        android:text="十六进制" android:textColor="@color/text_secondary" android:textSize="14sp" />
+                    <TextView android:id="@+id/tv_hex" android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:text="--" android:textColor="@color/text_primary"
+                        android:textSize="16sp" android:fontFamily="monospace" android:textIsSelectable="true" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="支持前缀: 0x(十六进制) 0b(二进制) 0o(八进制)\n无前缀默认为十进制"
+            android:textColor="@color/text_hint" android:textSize="13sp" android:layout_marginTop="20dp" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,32 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme - 浅色简约 -->
+    <style name="Base.Theme.AllInOne" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorAccent">@color/text_primary</item>
+        <item name="android:windowBackground">@color/bg_primary</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/bg_primary</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowTranslucentStatus">false</item>
+    </style>
+
+    <style name="Theme.AllInOne" parent="Base.Theme.AllInOne" />
+
+    <!-- 视频模块深色主题 -->
+    <style name="Theme.AllInOne.Video" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">@color/video_background</item>
+        <item name="android:statusBarColor">@color/video_background</item>
+        <item name="android:navigationBarColor">@color/video_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <!-- 播放器全屏主题 -->
+    <style name="Theme.AllInOne.Playback" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">@color/black</item>
+        <item name="android:statusBarColor">@color/black</item>
+        <item name="android:navigationBarColor">@color/black</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+</resources>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/bg_primary"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="56dp"
+        android:orientation="horizontal" android:gravity="center_vertical" android:paddingHorizontal="16dp">
+        <ImageView android:id="@+id/iv_back" android:layout_width="32dp" android:layout_height="32dp"
+            android:src="@android:drawable/ic_menu_revert" android:padding="4dp" app:tint="@color/icon_primary" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="随机数生成器" android:textColor="@color/text_primary" android:textSize="20sp"
+            android:textStyle="bold" android:layout_marginStart="12dp" />
+    </LinearLayout>
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider" />
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical" android:padding="24dp">
+
+        <TextView android:id="@+id/tv_result" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="点击生成" android:textSize="32sp" android:textStyle="bold" android:textColor="@color/text_primary"
+            android:gravity="center" android:background="@drawable/bg_input_rounded" android:padding="24dp"
+            android:minHeight="80dp" />
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginTop="24dp">
+            <EditText android:id="@+id/et_min" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:background="@drawable/bg_input_rounded" android:hint="最小值"
+                android:inputType="numberSigned" android:padding="14dp" android:textColor="@color/text_primary"
+                android:textColorHint="@color/text_hint" android:gravity="center" android:layout_marginEnd="8dp" />
+            <EditText android:id="@+id/et_max" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:background="@drawable/bg_input_rounded" android:hint="最大值"
+                android:inputType="numberSigned" android:padding="14dp" android:textColor="@color/text_primary"
+                android:textColorHint="@color/text_hint" android:gravity="center" android:layout_marginStart="8dp" />
+        </LinearLayout>
+
+        <EditText android:id="@+id/et_count" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:background="@drawable/bg_input_rounded" android:hint="生成个数（默认1，最多100）"
+            android:inputType="number" android:padding="14dp" android:textColor="@color/text_primary"
+            android:textColorHint="@color/text_hint" android:layout_marginTop="12dp" />
+
+        <com.google.android.material.button.MaterialButton android:id="@+id/btn_generate"
+            android:layout_width="match_parent" android:layout_height="48dp"
+            android:text="生成随机数" app:cornerRadius="12dp" app:backgroundTint="@color/primary"
+            android:layout_marginTop="16dp" />
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginTop="12dp">
+            <com.google.android.material.button.MaterialButton android:id="@+id/btn_dice"
+                android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1"
+                android:text="🎲 掷骰子" app:cornerRadius="12dp"
+                style="@style/Widget.Material3.Button.OutlinedButton" app:strokeColor="@color/primary"
+                android:textColor="@color/primary" android:layout_marginEnd="8dp" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/btn_coin"
+                android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1"
+                android:text="🪙 抛硬币" app:cornerRadius="12dp"
+                style="@style/Widget.Material3.Button.OutlinedButton" app:strokeColor="@color/primary"
+                android:textColor="@color/primary" android:layout_marginStart="8dp" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

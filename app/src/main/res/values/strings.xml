@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">AllInOne</string>
+
+    <!-- 抽屉菜单 -->
+    <string name="drawer_open">打开菜单</string>
+    <string name="drawer_close">关闭菜单</string>
+
+    <!-- 视频模块字符串 -->
+    <string name="title_parsehub">PARSEHUB</string>
+    <string name="video_link_label">视频链接：</string>
+    <string name="video_link_placeholder">粘贴视频链接...</string>
+    <string name="btn_paste">粘贴</string>
+    <string name="btn_clear">清空</string>
+    <string name="btn_play">播放</string>
+    <string name="description_text">支持全网视频网站解析，更多惊喜可以自行探索...</string>
+    <string name="btn_iqiyi">爱奇艺</string>
+    <string name="btn_tencent">腾讯视频</string>
+    <string name="btn_youku">优酷视频</string>
+    <string name="usage_instructions">使用说明：</string>
+    <string name="step_1_title">第一步：</string>
+    <string name="step_1_content">进入各大视频网站，找到想要观看的VIP视频，然后复制完整的视频链接。</string>
+    <string name="step_2_title">第二步：</string>
+    <string name="step_2_content">将复制的视频链接粘贴到播放地址栏，并点击"播放"。</string>
+    <string name="step_3_title">第三步：</string>
+    <string name="step_3_content">等待解析完成，即可免费观看VIP视频。</string>
+    <string name="source_problem_note">播放源限制级广告问题我没办法解决，我正在寻求更好的播放源，敬请等待，谢谢！        投诉邮箱:lmtaikula@gmail.com</string>
+    <string name="warning_jump">⚠️ 上述按钮根据访客网络等问题，可能会跳转到国际站，届时请手动访问对应平台获取链接</string>
+    <string name="warning_ad">⚠️ 不要相信视频中任何广告</string>
+    <string name="footer_title">ParseHub - 专业视频解析服务</string>
+    <string name="footer_legal">仅供学习使用，请遵守相关法律法规</string>
+    <string name="author_text">作者: 芝麻</string>
+    <string name="version_text">版本号: v1.0</string>
+    <string name="error_invalid_url">无效的视频链接</string>
+    <string name="error_clipboard_empty">剪切板为空</string>
+</resources>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/bg_primary"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="56dp"
+        android:orientation="horizontal" android:gravity="center_vertical" android:paddingHorizontal="16dp">
+        <ImageView android:id="@+id/iv_back" android:layout_width="32dp" android:layout_height="32dp"
+            android:src="@android:drawable/ic_menu_revert" android:padding="4dp" app:tint="@color/icon_primary" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="翻译工具" android:textColor="@color/text_primary" android:textSize="20sp"
+            android:textStyle="bold" android:layout_marginStart="12dp" />
+    </LinearLayout>
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider" />
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:padding="24dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+            <EditText android:id="@+id/et_input" android:layout_width="match_parent" android:layout_height="120dp"
+                android:background="@drawable/bg_input_rounded" android:hint="输入要翻译的文本..."
+                android:textColor="@color/text_primary" android:textColorHint="@color/text_hint"
+                android:padding="16dp" android:gravity="top|start" android:inputType="textMultiLine" android:textSize="15sp" />
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:layout_marginTop="16dp">
+                <com.google.android.material.button.MaterialButton android:id="@+id/btn_translate_en"
+                    android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1"
+                    android:text="翻译为英文" app:cornerRadius="12dp" app:backgroundTint="@color/primary"
+                    android:layout_marginEnd="8dp" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/btn_translate_zh"
+                    android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1"
+                    android:text="翻译为中文" app:cornerRadius="12dp"
+                    style="@style/Widget.Material3.Button.OutlinedButton" app:strokeColor="@color/primary"
+                    android:textColor="@color/primary" android:layout_marginStart="8dp" />
+            </LinearLayout>
+
+            <TextView android:id="@+id/tv_result" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:textColor="@color/text_primary" android:textSize="16sp" android:layout_marginTop="24dp"
+                android:padding="16dp" android:background="@drawable/bg_input_rounded" android:minHeight="80dp" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
